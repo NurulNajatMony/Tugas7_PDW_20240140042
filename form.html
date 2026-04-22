@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Registrasi Personel</title>
+    <link rel="stylesheet" href="form.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="glass-form">
+        <form onsubmit="alert('Data Berhasil Disimpan!'); window.location.href='index.html'; return false;">
+            <h2>REGISTRASI</h2>
+            <input type="text" placeholder="Nama Lengkap" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="password" placeholder="Password" required>
+            <input type="text" placeholder="Alamat Domisili" required>
+            
+            <div class="radio-row">
+                <span>Jenis Kelamin:</span>
+                <label><input type="radio" name="jk" checked> Laki-laki</label>
+                <label><input type="radio" name="jk"> Perempuan</label>
+            </div>
+
+            <select required class="provinsi-select">
+                <option value="">-- Pilih Provinsi --</option>
+                <option>Aceh</option><option>Sumatera Utara</option><option>Sumatera Barat</option>
+                <option>Riau</option><option>Kepulauan Riau</option><option>Jambi</option>
+                <option>Sumatera Selatan</option><option>Bangka Belitung</option><option>Bengkulu</option>
+                <option>Lampung</option><option>DKI Jakarta</option><option>Jawa Barat</option>
+                <option>Banten</option><option>Jawa Tengah</option><option>DI Yogyakarta</option>
+                <option>Jawa Timur</option><option>Bali</option><option>Nusa Tenggara Barat</option>
+                <option>Nusa Tenggara Timur</option><option>Kalimantan Barat</option><option>Kalimantan Tengah</option>
+                <option>Kalimantan Selatan</option><option>Kalimantan Timur</option><option>Kalimantan Utara</option>
+                <option>Sulawesi Utara</option><option>Sulawesi Tengah</option><option>Sulawesi Selatan</option>
+                <option>Sulawesi Tenggara</option><option>Gorontalo</option><option>Sulawesi Barat</option>
+                <option>Maluku</option><option>Maluku Utara</option><option>Papua</option>
+                <option>Papua Barat</option><option>Papua Selatan</option><option>Papua Tengah</option>
+                <option>Papua Pegunungan</option><option>Papua Barat Daya</option>
+            </select>
+
+            <textarea placeholder="Alasan Bergabung..." rows="2"></textarea>
+            <button type="submit" class="btn-glow">SUBMIT</button>
+        </form>
+        <a href="index.html" class="back-link">Kembali</a>
+    </div>
+</body>
+</html>
